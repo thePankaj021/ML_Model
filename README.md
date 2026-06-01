@@ -1,4 +1,4 @@
-# Student Score Prediction (Docker ML Assignment)
+# Student Score Prediction (Docker ML )
 
 This project predicts student exam scores based on study hours using Linear Regression.
 
